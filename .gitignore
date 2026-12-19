@@ -2,3 +2,10 @@ node_modules/
 dist/
 .pnpm-store/
 *.tsbuildinfo
+
+.env
+
+# Local agent tooling
+.agents/
+.claude/
+skills-lock.json
